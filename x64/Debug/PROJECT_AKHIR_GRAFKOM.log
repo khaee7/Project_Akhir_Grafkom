@@ -1,0 +1,5 @@
+﻿  main.cpp
+D:\VSCOM\PROJECT_AKHIR_GRAFKOM\PROJECT_AKHIR_GRAFKOM\main.cpp(248,20): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+D:\VSCOM\PROJECT_AKHIR_GRAFKOM\PROJECT_AKHIR_GRAFKOM\main.cpp(250,24): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+D:\VSCOM\PROJECT_AKHIR_GRAFKOM\PROJECT_AKHIR_GRAFKOM\main.cpp(369,53): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  PROJECT_AKHIR_GRAFKOM.vcxproj -> D:\VSCOM\PROJECT_AKHIR_GRAFKOM\x64\Debug\PROJECT_AKHIR_GRAFKOM.exe
